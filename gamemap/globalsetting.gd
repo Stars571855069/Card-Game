@@ -87,7 +87,7 @@ var cardtemplate: Dictionary ={
 	"card5": {cardid=5,cardname="符文魔像",cardrarity=0,cardcost= 9,cardattack = 6,cardhealth = 6,cardsprite="res://resource/image/cardsprite/cardgolem.png",cardslot=0,cardability=0},
 	"card6": {cardid=6,cardname="骷髅",cardrarity=0,cardcost= 0,cardattack = 1,cardhealth = 1,cardsprite="res://resource/image/cardsprite/cardskeleton.png",cardslot=0,cardability=0},
 	"card7": {cardid=7,cardname="强化陷阱",cardrarity=0,cardcost= 4,cardattack = 3,cardhealth = 3,cardsprite="res://resource/image/cardsprite/cardtrap.png",cardslot=0,cardability=0},
-	"card8": {cardid=8,cardname="野人",cardrarity=0,cardcost= 0,cardattack = 1,cardhealth = 1,cardsprite="res://resource/image/cardsprite/cardwildcreature.png",cardslot=0,cardability=0},
+	"card8": {cardid=8,cardname="野人",cardrarity=0,cardcost= 0,cardattack = 1,cardhealth = 1,cardsprite="res://resource/image/cardsprite/cardwildcreature.png",cardslot=0,cardability=1280},
 	"card9": {cardid=9,cardname="民兵",cardrarity=0,cardcost= 4,cardattack = 3,cardhealth = 4,cardsprite="res://resource/image/cardsprite/cardmillitia.png",cardslot=0,cardability=0},
 	"card10": {cardid=10,cardname="鱼人",cardrarity=0,cardcost= 1,cardattack = 2,cardhealth = 1,cardsprite="res://resource/image/cardsprite/cardmurloc.png",cardslot=0,cardability=0},
 	"card11": {cardid=11,cardname="猎犬",cardrarity=0,cardcost= 4,cardattack = 2,cardhealth = 3,cardsprite="res://resource/image/cardsprite/cardhound.png",cardslot=0,cardability=8192},
