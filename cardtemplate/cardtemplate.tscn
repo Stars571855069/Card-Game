@@ -87,7 +87,7 @@ func card_ability_load():
 			sigil_frame.add_child(sigil_added)
 			sigil_frame.add_to_group(\"sigil_group\")
 			sigil_added.sigil_imageload(Globalsetting.global_sigil_image_route[groupindex])
-		groupindex+=1
+		groupindex+=1	
 	pass
 
 func card_ability_clear():
